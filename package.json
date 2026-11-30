@@ -1,0 +1,16 @@
+{
+  "name": "neon-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "دستیار هوش مصنوعی فارسی: چت، ساخت عکس و ساخت ویدیو",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "node server/index.mjs"
+  }
+}
